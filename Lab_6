@@ -8,3 +8,7 @@ df = pd.read_csv("data01.csv")
 x_house_median_age = df['Housing_Median_Age'].median()
 y_median_house_value = df['Median_House_Value']
 print("Here's the median house value", x_house_median)
+
+#2: Find the total number of rooms that are less than 500, then replace them with the median value of total_rooms
+rooms_median = df['Total_Rooms'].median()
+df.loc['Total_Rooms'] >500, 'Total_Room'] == rooms_median
