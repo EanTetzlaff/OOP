@@ -2,7 +2,7 @@ import panda as pd
 
 df = pd_read_csv("data.csv")
 
-#df.head(15)
+df.head(15)
 #df.loc[[2,15]]
 #df.dropna
 
