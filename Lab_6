@@ -1,23 +1,10 @@
-import panda as pd
+import pandas as pd
+import matplotlib.pyplot as plt
+import numpy as np
 
-df = pd_read_csv("data01.csv")
+df = pd.read_csv("data01.csv")
 
-df.head(15)
-#df.loc[[2,15]]
-#df.dropna
-
-#df.fillna(120, implace = True)
-
-x = df['Calories'].mean
-df.fillna({Calories:x}, implace = True)
-
-x_duration_mean = df['Duration'].mean
-
-x_pulse_mean= df['Pulse'].mean
-
-myPulse = df
-myCalroies = df
-
-plt.plot(myPulse)
-plt.plt(myCalroies)
-plt.show()
+#1: Find the median of the median_house_value column and print it
+x_house_median_age = df['Housing_Median_Age'].median()
+y_median_house_value = df['Median_House_Value']
+print("Here's the median house value", x_house_median)
