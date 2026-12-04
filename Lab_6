@@ -2,13 +2,25 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
 
-df = pd.read_csv("data01.csv")
+df = pd.read_csv("/data01.csv")
 
 #1: Find the median of the median_house_value column and print it
-x_house_median_age = df['Housing_Median_Age'].median()
-y_median_house_value = df['Median_House_Value']
-print("Here's the median house value", x_house_median)
+x_house_median_value = df['median_house_value'].median()
+print("Here's the median house value", x_house_median_value)
 
 #2: Find the total number of rooms that are less than 500, then replace them with the median value of total_rooms
-rooms_median = df['Total_Rooms'].median()
-df.loc['Total_Rooms'] >500, 'Total_Room'] == rooms_median
+rooms_median = df['total_rooms'].median()
+df.loc[df['total_rooms'] < 500, 'total_rooms'] = rooms_median
+      
+#3 Print the housing_median_age less than 25, and print the rows
+under_25_houses = df[df['housing_median_age'] <25]
+print(under_25_houses)
+      
+#4 Draw any type of graph for any two relevant columns in the CSV file
+myYear = df['housing_median_age']
+myValue = df['median_house_value']
+
+plt.scatter(myYear, myValue)
+plt.xlabel('Median_House_Age')
+plt.ylabel('Median_House_Value')
+plt.show()
