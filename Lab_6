@@ -1,6 +1,6 @@
 import panda as pd
 
-df = pd_read_csv("data.csv")
+df = pd_read_csv("data01.csv")
 
 df.head(15)
 #df.loc[[2,15]]
