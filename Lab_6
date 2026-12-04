@@ -16,7 +16,7 @@ df.loc[df['total_rooms'] < 500, 'total_rooms'] = rooms_median
 under_25_houses = df[df['housing_median_age'] <25]
 print(under_25_houses)
       
-#4 Draw any type of graph for any two relevant columns in the CSV file
+#4 Draw a scatter plot graph for any two relevant columns in the CSV file
 myYear = df['housing_median_age']
 myValue = df['median_house_value']
 
