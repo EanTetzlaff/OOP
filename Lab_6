@@ -21,6 +21,8 @@ myYear = df['housing_median_age']
 myValue = df['median_house_value']
 
 plt.scatter(myYear, myValue)
+
 plt.xlabel('Median_House_Age_in_Years')
 plt.ylabel('Median_House_Value')
+
 plt.show()
