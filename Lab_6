@@ -12,7 +12,7 @@ print("Here's the median house value", x_house_median_value)
 rooms_median = df['total_rooms'].median()
 df.loc[df['total_rooms'] < 500, 'total_rooms'] = rooms_median
       
-#3 Print the housing_median_age less than 25, and print the rows
+#3 Print the housing_median_age less than 25, and print the rows                  #NEED TO FIX
 under_25_houses = df[df['housing_median_age'] <25]
 print(under_25_houses)
       
@@ -23,4 +23,20 @@ myValue = df['median_house_value']
 plt.scatter(myYear, myValue)
 plt.xlabel('Median_House_Age_in_Years')
 plt.ylabel('Median_House_Value')
+plt.show()
+
+
+import pandas as pd
+import matplotlib.pyplot as plt
+import numpy as np
+df = pd.read_csv("data.csv")
+x = df['Calories'].mean()
+print("Mean:", x)
+df.fillna({"Calories":x}, inplace=True)
+#----------------------------------
+x_pulse_mean = df['Pulse'].mean()
+df.fillna({"Pulse":x_pulse_mean}, inplace=True)
+myPulse = np.array(df['Pulse'])
+myCalories = np.array(df['Calories'])
+plt.scatter(myPulse, myCalories)
 plt.show()
